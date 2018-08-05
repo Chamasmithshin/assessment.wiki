@@ -9,3 +9,6 @@ Chrome でしか動作しません。
 - ぶどう
 
 [googleのサイト](https://google.com)
+
+### 診断結果
+[こちら](Results)
